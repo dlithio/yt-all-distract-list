@@ -1097,6 +1097,16 @@
     "in_supplement": false
   },
   {
+    "selector": "more-from-yt-entry",
+    "sources": [
+      "string"
+    ],
+    "scoped": false,
+    "guard": null,
+    "published": false,
+    "in_supplement": false
+  },
+  {
     "selector": "more-from-yt-spacer",
     "sources": [
       "string"
@@ -1801,6 +1811,16 @@
     "in_supplement": true
   },
   {
+    "selector": "ytd-guide-collapsible-section-entry-renderer",
+    "sources": [
+      "string"
+    ],
+    "scoped": false,
+    "guard": null,
+    "published": false,
+    "in_supplement": false
+  },
+  {
     "selector": "ytd-guide-entry-renderer",
     "sources": [
       "string"
@@ -1882,36 +1902,6 @@
   },
   {
     "selector": "ytd-guide-entry-renderer a[title=\"Shorts\"]",
-    "sources": [
-      "string"
-    ],
-    "scoped": true,
-    "guard": null,
-    "published": false,
-    "in_supplement": false
-  },
-  {
-    "selector": "ytd-guide-entry-renderer:has(#endpoint[href^=\"/@\"])",
-    "sources": [
-      "string"
-    ],
-    "scoped": true,
-    "guard": null,
-    "published": false,
-    "in_supplement": false
-  },
-  {
-    "selector": "ytd-guide-entry-renderer:has(#endpoint[href^=\"/c/\"])",
-    "sources": [
-      "string"
-    ],
-    "scoped": true,
-    "guard": null,
-    "published": false,
-    "in_supplement": false
-  },
-  {
-    "selector": "ytd-guide-entry-renderer:has(#endpoint[href^=\"/channel/\"])",
     "sources": [
       "string"
     ],
@@ -2016,16 +2006,6 @@
       "string"
     ],
     "scoped": false,
-    "guard": null,
-    "published": false,
-    "in_supplement": false
-  },
-  {
-    "selector": "ytd-guide-section-renderer:has(a#endpoint[href^=\"/feed/subscriptions\"])",
-    "sources": [
-      "string"
-    ],
-    "scoped": true,
     "guard": null,
     "published": false,
     "in_supplement": false

@@ -1,14 +1,20 @@
 # Maintenance Report
 
-- Generated: 2026.12.22
-- Upstream commit: 22caa217d2dca95e993c331bd0957c1dc2c3d9a3
-- Harvested: 389 | published: 247 | in supplement: 19 | unblocked candidates: 142
+- Generated: 2026.12.23
+- Upstream commit: 2c607f7dab39f553ffba73e3b43c9c3d1315c0b9
+- Harvested: 387 | published: 247 | in supplement: 19 | unblocked candidates: 140
 
 ## Changes since last run
 
-_No new selectors._
+**New upstream selectors:**
+- `more-from-yt-entry`
+- `ytd-guide-collapsible-section-entry-renderer`
 
-_No removed selectors._
+**Removed upstream selectors:**
+- `ytd-guide-entry-renderer:has(#endpoint[href^="/@"])`
+- `ytd-guide-entry-renderer:has(#endpoint[href^="/c/"])`
+- `ytd-guide-entry-renderer:has(#endpoint[href^="/channel/"])`
+- `ytd-guide-section-renderer:has(a#endpoint[href^="/feed/subscriptions"])`
 
 ## Unblocked candidates
 
@@ -28,6 +34,7 @@ Selectors the extension references that your list does NOT block. Add the ones y
 - `.ytp-time-duration`
 - `.ytp-upnext-container`
 - `grid-shelf-view-model`
+- `more-from-yt-entry`
 - `more-from-yt-spacer`
 - `yt-badge-view-model`
 - `yt-chip-cloud-chip-renderer`
@@ -49,6 +56,7 @@ Selectors the extension references that your list does NOT block. Add the ones y
 - `ytd-compact-video-renderer`
 - `ytd-compact-video-renderer[is-shorts]`
 - `ytd-expanded-shelf-contents-renderer`
+- `ytd-guide-collapsible-section-entry-renderer`
 - `ytd-guide-entry-renderer`
 - `ytd-guide-entry-renderer #endpoint[title="Home"]`
 - `ytd-guide-entry-renderer #endpoint[title="Shorts"]`
@@ -58,11 +66,7 @@ Selectors the extension references that your list does NOT block. Add the ones y
 - `ytd-guide-entry-renderer a[href^="/shorts"]`
 - `ytd-guide-entry-renderer a[title="Home"]`
 - `ytd-guide-entry-renderer a[title="Shorts"]`
-- `ytd-guide-entry-renderer:has(#endpoint[href^="/@"])`
-- `ytd-guide-entry-renderer:has(#endpoint[href^="/c/"])`
-- `ytd-guide-entry-renderer:has(#endpoint[href^="/channel/"])`
 - `ytd-guide-section-renderer`
-- `ytd-guide-section-renderer:has(a#endpoint[href^="/feed/subscriptions"])`
 - `ytd-horizontal-card-list-renderer`
 - `ytd-item-section-renderer > #contents`
 - `ytd-logo`
