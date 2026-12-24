@@ -1,20 +1,14 @@
 # Maintenance Report
 
-- Generated: 2026.12.23
-- Upstream commit: 2c607f7dab39f553ffba73e3b43c9c3d1315c0b9
+- Generated: 2026.12.24
+- Upstream commit: 3dc9d7c09d2c0010ded40717d3da7d4a2db3687a
 - Harvested: 387 | published: 247 | in supplement: 19 | unblocked candidates: 140
 
 ## Changes since last run
 
-**New upstream selectors:**
-- `more-from-yt-entry`
-- `ytd-guide-collapsible-section-entry-renderer`
+_No new selectors._
 
-**Removed upstream selectors:**
-- `ytd-guide-entry-renderer:has(#endpoint[href^="/@"])`
-- `ytd-guide-entry-renderer:has(#endpoint[href^="/c/"])`
-- `ytd-guide-entry-renderer:has(#endpoint[href^="/channel/"])`
-- `ytd-guide-section-renderer:has(a#endpoint[href^="/feed/subscriptions"])`
+_No removed selectors._
 
 ## Unblocked candidates
 
