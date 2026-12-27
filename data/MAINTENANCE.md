@@ -1,7 +1,7 @@
 # Maintenance Report
 
-- Generated: 2026.12.26
-- Upstream commit: 3dc9d7c09d2c0010ded40717d3da7d4a2db3687a
+- Generated: 2026.12.27
+- Upstream commit: 7017a6f9a938235573eee8275840793f45b6afde
 - Harvested: 387 | published: 247 | in supplement: 19 | unblocked candidates: 140
 
 ## Changes since last run
